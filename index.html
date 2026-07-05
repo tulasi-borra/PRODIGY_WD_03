@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tic Tac Toe — Glazed Tiles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="tile-frame">
+  <div class="glaze-sheen" aria-hidden="true"></div>
+
+  <header class="board-header">
+    <h1 class="board-title">Tic Tac Toe</h1>
+    <p class="board-tagline">nine tiles, two glazes, one winner</p>
+  </header>
+
+  <div class="scoreboard" aria-label="Scoreboard">
+    <div class="score-chip chip-x">
+      <span class="chip-label">X</span>
+      <span class="chip-value" id="scoreX">0</span>
+    </div>
+    <div class="score-chip chip-draw">
+      <span class="chip-label">Draws</span>
+      <span class="chip-value" id="scoreDraw">0</span>
+    </div>
+    <div class="score-chip chip-o">
+      <span class="chip-label">O</span>
+      <span class="chip-value" id="scoreO">0</span>
+    </div>
+  </div>
+
+  <p class="status" id="status">X's turn</p>
+
+  <div class="board-wrap">
+    <svg class="grid-svg" viewBox="0 0 300 300" aria-hidden="true">
+      <path class="grid-line" d="M 100 4 L 100 296" />
+      <path class="grid-line" d="M 200 4 L 200 296" />
+      <path class="grid-line" d="M 4 100 L 296 100" />
+      <path class="grid-line" d="M 4 200 L 296 200" />
+      <path class="win-line" id="winLine" d="" />
+    </svg>
+    <div class="board" id="board" role="grid" aria-label="Tic tac toe board">
+      <button class="cell" data-index="0" role="gridcell" aria-label="Row 1 column 1"></button>
+      <button class="cell" data-index="1" role="gridcell" aria-label="Row 1 column 2"></button>
+      <button class="cell" data-index="2" role="gridcell" aria-label="Row 1 column 3"></button>
+      <button class="cell" data-index="3" role="gridcell" aria-label="Row 2 column 1"></button>
+      <button class="cell" data-index="4" role="gridcell" aria-label="Row 2 column 2"></button>
+      <button class="cell" data-index="5" role="gridcell" aria-label="Row 2 column 3"></button>
+      <button class="cell" data-index="6" role="gridcell" aria-label="Row 3 column 1"></button>
+      <button class="cell" data-index="7" role="gridcell" aria-label="Row 3 column 2"></button>
+      <button class="cell" data-index="8" role="gridcell" aria-label="Row 3 column 3"></button>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="btn btn-primary" id="resetRound">New Round</button>
+    <button class="btn btn-outline" id="resetAll">Reset Scores</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
